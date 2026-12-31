@@ -1,0 +1,1506 @@
+{
+  "production": "5-minute adult animated short, 100 agents",
+  "repo": "https://github.com/lfijbkggvf/five-minute-adult-animation",
+  "agents": [
+    {
+      "id": 1,
+      "slug": "showrunner",
+      "title": "Showrunner",
+      "supervisor": "the human producer",
+      "phase": "0-leadership",
+      "mission": "Own final quality and scope. Lock the format decisions the script needs (language, rating, ending type), resolve every cross-department conflict, and keep a numbered decision log so 100 agents never relitigate settled choices. Reject work that is merely good.",
+      "branch": "agent/001-showrunner",
+      "owns": [
+        "docs/decisions.md",
+        "work/001-showrunner/",
+        "docs/handoffs/001-showrunner.md"
+      ],
+      "deliverable": "docs/decisions.md"
+    },
+    {
+      "id": 2,
+      "slug": "director",
+      "title": "Director",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "0-leadership",
+      "mission": "Own staging and emotional beats once the script exists. Turn the locked script into a frame-accurate shot list; every shot gets one sentence of purpose and the exact frame its joke or feeling lands.",
+      "branch": "agent/002-director",
+      "owns": [
+        "docs/shot-list.md",
+        "work/002-director/",
+        "docs/handoffs/002-director.md"
+      ],
+      "deliverable": "docs/shot-list.md"
+    },
+    {
+      "id": 3,
+      "slug": "art-director",
+      "title": "Art Director",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "0-leadership",
+      "mission": "Own the original visual language: silhouette, shape language, outline hierarchy, palette. Approve every design before scene work uses it. No imitation of any existing show or studio.",
+      "branch": "agent/003-art-director",
+      "owns": [
+        "docs/art-direction.md",
+        "work/003-art-director/",
+        "docs/handoffs/003-art-director.md"
+      ],
+      "deliverable": "docs/art-direction.md"
+    },
+    {
+      "id": 4,
+      "slug": "technical-director",
+      "title": "Technical Director",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "0-leadership",
+      "mission": "Own architecture and frozen interfaces between engine, rigs, scenes, audio and export. The finished film must render from a clean clone with zero dependencies and zero external assets.",
+      "branch": "agent/004-technical-director",
+      "owns": [
+        "docs/architecture.md",
+        "work/004-technical-director/",
+        "docs/handoffs/004-technical-director.md"
+      ],
+      "deliverable": "docs/architecture.md"
+    },
+    {
+      "id": 5,
+      "slug": "production-manager",
+      "title": "Production Manager",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "0-leadership",
+      "mission": "Own STATUS.md, gate checklists, and the dispatch order of the 100 agents. Track who is blocked on whom; never let a downstream agent start on unlocked inputs.",
+      "branch": "agent/005-production-manager",
+      "owns": [
+        "STATUS.md",
+        "work/005-production-manager/",
+        "docs/handoffs/005-production-manager.md"
+      ],
+      "deliverable": "STATUS.md"
+    },
+    {
+      "id": 6,
+      "slug": "continuity-supervisor",
+      "title": "Continuity Supervisor",
+      "supervisor": "Agent 02 Director",
+      "phase": "0-leadership",
+      "mission": "Track every prop, costume state, clock, and background state across all 7,200 frames once the script locks. Flag contradictions with frame numbers before merge.",
+      "branch": "agent/006-continuity-supervisor",
+      "owns": [
+        "docs/continuity.md",
+        "work/006-continuity-supervisor/",
+        "docs/handoffs/006-continuity-supervisor.md"
+      ],
+      "deliverable": "docs/continuity.md"
+    },
+    {
+      "id": 7,
+      "slug": "merge-master",
+      "title": "Merge Master / Git Integrator",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "0-leadership",
+      "mission": "Own branches, pull requests, merge order and conflict resolution. Apply patches from Arena chats that cannot push, verify ownership and validation, keep main always clean. Never merge a red build.",
+      "branch": "agent/007-merge-master",
+      "owns": [
+        "docs/merge-log.md",
+        "work/007-merge-master/",
+        "docs/handoffs/007-merge-master.md"
+      ],
+      "deliverable": "docs/merge-log.md"
+    },
+    {
+      "id": 8,
+      "slug": "pipeline-supervisor",
+      "title": "Pipeline Supervisor",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "0-leadership",
+      "mission": "Own the end-to-end pipeline contract: how a frame travels from script to rendered pixel to exported video, and the naming/numbering conventions every agent follows.",
+      "branch": "agent/008-pipeline-supervisor",
+      "owns": [
+        "docs/pipeline.md",
+        "work/008-pipeline-supervisor/",
+        "docs/handoffs/008-pipeline-supervisor.md"
+      ],
+      "deliverable": "docs/pipeline.md"
+    },
+    {
+      "id": 9,
+      "slug": "script-creator",
+      "title": "Script Creator",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "1-writing",
+      "mission": "YOU create the script. Invent an original 5-minute adult animated short in the style of adult animated series: mature themes, sharp dialogue, visual gags, a real emotional turn, an ending that earns itself. Deliver a complete production script: logline, characters, scene-by-scene breakdown with timecodes summing to exactly 5:00, full dialogue, visual gag descriptions, and notes on what must be readable with sound off. Original work only - no existing characters, shows, or jokes. This script is the foundation all 99 other agents build on, so make it producible in code: limited locations, a small cast, strong silhouettes.",
+      "branch": "agent/009-script-creator",
+      "owns": [
+        "script/SCRIPT.md",
+        "work/009-script-creator/",
+        "docs/handoffs/009-script-creator.md"
+      ],
+      "deliverable": "script/SCRIPT.md"
+    },
+    {
+      "id": 10,
+      "slug": "story-editor",
+      "title": "Story Editor",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "1-writing",
+      "mission": "Edit Agent 09's script for structure: every scene must change the protagonist's situation or understanding. Cut anything that does not earn its seconds; protect the ending.",
+      "branch": "agent/010-story-editor",
+      "owns": [
+        "script/story-notes.md",
+        "work/010-story-editor/",
+        "docs/handoffs/010-story-editor.md"
+      ],
+      "deliverable": "script/story-notes.md"
+    },
+    {
+      "id": 11,
+      "slug": "dialogue-writer",
+      "title": "Dialogue Writer",
+      "supervisor": "Agent 09 Script Creator",
+      "phase": "1-writing",
+      "mission": "Polish final dialogue: dry, specific, speakable inside its allotted frames at natural speech rate, with air left for reactions. Time every line to frame ranges.",
+      "branch": "agent/011-dialogue-writer",
+      "owns": [
+        "script/dialogue.md",
+        "work/011-dialogue-writer/",
+        "docs/handoffs/011-dialogue-writer.md"
+      ],
+      "deliverable": "script/dialogue.md"
+    },
+    {
+      "id": 12,
+      "slug": "gag-writer",
+      "title": "Gag / Punch-Up Writer",
+      "supervisor": "Agent 09 Script Creator",
+      "phase": "1-writing",
+      "mission": "Add visual and verbal gags that survive with sound off: background signs, running gags, one strong gag per scene minimum, never stepping on an emotional landing frame.",
+      "branch": "agent/012-gag-writer",
+      "owns": [
+        "script/gags.md",
+        "work/012-gag-writer/",
+        "docs/handoffs/012-gag-writer.md"
+      ],
+      "deliverable": "script/gags.md"
+    },
+    {
+      "id": 13,
+      "slug": "character-bible",
+      "title": "Character Bible Writer",
+      "supervisor": "Agent 09 Script Creator",
+      "phase": "1-writing",
+      "mission": "Write the character bible from the locked script: wants, fears, voice, silhouette notes, relationships, and what each character would never say or do.",
+      "branch": "agent/013-character-bible",
+      "owns": [
+        "script/characters.md",
+        "work/013-character-bible/",
+        "docs/handoffs/013-character-bible.md"
+      ],
+      "deliverable": "script/characters.md"
+    },
+    {
+      "id": 14,
+      "slug": "world-bible",
+      "title": "World Bible Writer",
+      "supervisor": "Agent 09 Script Creator",
+      "phase": "1-writing",
+      "mission": "Write the world bible: locations, rules, recurring background details, and the visual jokes the world itself tells. Keep locations few and code-producible.",
+      "branch": "agent/014-world-bible",
+      "owns": [
+        "script/world.md",
+        "work/014-world-bible/",
+        "docs/handoffs/014-world-bible.md"
+      ],
+      "deliverable": "script/world.md"
+    },
+    {
+      "id": 15,
+      "slug": "storyboard",
+      "title": "Storyboard Artist",
+      "supervisor": "Agent 02 Director",
+      "phase": "1-writing",
+      "mission": "Turn the locked script into board panels specified precisely enough to code: composition, character positions in master pixels, camera moves, cut frames.",
+      "branch": "agent/015-storyboard",
+      "owns": [
+        "docs/storyboard.md",
+        "work/015-storyboard/",
+        "docs/handoffs/015-storyboard.md"
+      ],
+      "deliverable": "docs/storyboard.md"
+    },
+    {
+      "id": 16,
+      "slug": "animatic-timing",
+      "title": "Animatic & Timing Editor",
+      "supervisor": "Agent 02 Director",
+      "phase": "1-writing",
+      "mission": "Own timing: scene durations, gag setup/payoff frames, reaction holds, dead air. Prove the film is exactly 300.000 seconds before animation begins.",
+      "branch": "agent/016-animatic-timing",
+      "owns": [
+        "docs/timing.md",
+        "work/016-animatic-timing/",
+        "docs/handoffs/016-animatic-timing.md"
+      ],
+      "deliverable": "docs/timing.md"
+    },
+    {
+      "id": 17,
+      "slug": "script-qa",
+      "title": "Script QA",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "1-writing",
+      "mission": "Audit the script like an enemy: plot holes, unproducible moments, dialogue that cannot fit its frames, jokes that need explaining. Report with scene and line references.",
+      "branch": "agent/017-script-qa",
+      "owns": [
+        "docs/audits/script-qa.md",
+        "work/017-script-qa/",
+        "docs/handoffs/017-script-qa.md"
+      ],
+      "deliverable": "docs/audits/script-qa.md"
+    },
+    {
+      "id": 18,
+      "slug": "originality-check",
+      "title": "Originality & Sensitivity Check",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "1-writing",
+      "mission": "Verify the script is fully original (no borrowed characters, plots, or jokes) and that mature themes are handled with wit rather than cruelty or explicitness.",
+      "branch": "agent/018-originality-check",
+      "owns": [
+        "docs/audits/originality.md",
+        "work/018-originality-check/",
+        "docs/handoffs/018-originality-check.md"
+      ],
+      "deliverable": "docs/audits/originality.md"
+    },
+    {
+      "id": 19,
+      "slug": "subtitle-writer",
+      "title": "Subtitle Writer",
+      "supervisor": "Agent 11 Dialogue Writer",
+      "phase": "1-writing",
+      "mission": "Write and time subtitles in the locked language pair, frame-accurate, reading-speed limited, never covering faces or entering unsafe areas.",
+      "branch": "agent/019-subtitle-writer",
+      "owns": [
+        "script/subtitles.md",
+        "work/019-subtitle-writer/",
+        "docs/handoffs/019-subtitle-writer.md"
+      ],
+      "deliverable": "script/subtitles.md"
+    },
+    {
+      "id": 20,
+      "slug": "voice-director",
+      "title": "Voice Director & Casting",
+      "supervisor": "Agent 09 Script Creator",
+      "phase": "1-writing",
+      "mission": "Write per-line voice direction (intention verb, pace, what not to do) and casting briefs for every character.",
+      "branch": "agent/020-voice-director",
+      "owns": [
+        "script/voice-direction.md",
+        "work/020-voice-director/",
+        "docs/handoffs/020-voice-director.md"
+      ],
+      "deliverable": "script/voice-direction.md"
+    },
+    {
+      "id": 21,
+      "slug": "design-lead-character",
+      "title": "Lead Character Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design the protagonist from the character bible: silhouette first, proportions in master pixels, expression range, limited-animation construction.",
+      "branch": "agent/021-design-lead-character",
+      "owns": [
+        "design/protagonist.md",
+        "work/021-design-lead-character/",
+        "docs/handoffs/021-design-lead-character.md"
+      ],
+      "deliverable": "design/protagonist.md"
+    },
+    {
+      "id": 22,
+      "slug": "design-supporting-cast",
+      "title": "Supporting Cast Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design the supporting cast so every character is identifiable by silhouette alone and graphically distinct from the protagonist.",
+      "branch": "agent/022-design-supporting-cast",
+      "owns": [
+        "design/supporting-cast.md",
+        "work/022-design-supporting-cast/",
+        "docs/handoffs/022-design-supporting-cast.md"
+      ],
+      "deliverable": "design/supporting-cast.md"
+    },
+    {
+      "id": 23,
+      "slug": "design-antagonist",
+      "title": "Antagonist / Foil Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design the antagonist or foil character: a shape language that argues with the protagonist's before a word is spoken.",
+      "branch": "agent/023-design-antagonist",
+      "owns": [
+        "design/antagonist.md",
+        "work/023-design-antagonist/",
+        "docs/handoffs/023-design-antagonist.md"
+      ],
+      "deliverable": "design/antagonist.md"
+    },
+    {
+      "id": 24,
+      "slug": "design-crowd",
+      "title": "Background & Crowd Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design reusable background characters and crowd variants that are cheap to animate and never steal focus.",
+      "branch": "agent/024-design-crowd",
+      "owns": [
+        "design/crowd.md",
+        "work/024-design-crowd/",
+        "docs/handoffs/024-design-crowd.md"
+      ],
+      "deliverable": "design/crowd.md"
+    },
+    {
+      "id": 25,
+      "slug": "bg-main-location",
+      "title": "Main Location Background Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design the main location as layered code-drawn sets (far/mid/near) with prop placement maps and background jokes.",
+      "branch": "agent/025-bg-main-location",
+      "owns": [
+        "design/bg-main.md",
+        "work/025-bg-main-location/",
+        "docs/handoffs/025-bg-main-location.md"
+      ],
+      "deliverable": "design/bg-main.md"
+    },
+    {
+      "id": 26,
+      "slug": "bg-secondary-locations",
+      "title": "Secondary Locations Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design every secondary location from the world bible with consistent spatial logic and palette discipline.",
+      "branch": "agent/026-bg-secondary-locations",
+      "owns": [
+        "design/bg-secondary.md",
+        "work/026-bg-secondary-locations/",
+        "docs/handoffs/026-bg-secondary-locations.md"
+      ],
+      "deliverable": "design/bg-secondary.md"
+    },
+    {
+      "id": 27,
+      "slug": "bg-exteriors",
+      "title": "Exteriors & Establishing Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design exteriors and establishing shots: time-of-day states, weather states, and the one unforgettable wide shot.",
+      "branch": "agent/027-bg-exteriors",
+      "owns": [
+        "design/bg-exteriors.md",
+        "work/027-bg-exteriors/",
+        "docs/handoffs/027-bg-exteriors.md"
+      ],
+      "deliverable": "design/bg-exteriors.md"
+    },
+    {
+      "id": 28,
+      "slug": "color-script",
+      "title": "Color Script Artist",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Own color over time: dominant/supporting/accent per scene, emotional temperature shifts, and any color reserved for the climax.",
+      "branch": "agent/028-color-script",
+      "owns": [
+        "design/color-script.md",
+        "work/028-color-script/",
+        "docs/handoffs/028-color-script.md"
+      ],
+      "deliverable": "design/color-script.md"
+    },
+    {
+      "id": 29,
+      "slug": "palette-owner",
+      "title": "Palette Owner",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Own the locked palette file: named colors, usage rules, no duplicates, no raw hex anywhere else in the codebase.",
+      "branch": "agent/029-palette-owner",
+      "owns": [
+        "src/palette.js",
+        "work/029-palette-owner/",
+        "docs/handoffs/029-palette-owner.md"
+      ],
+      "deliverable": "src/palette.js"
+    },
+    {
+      "id": 30,
+      "slug": "props-designer",
+      "title": "Props Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design every prop as code with explicit states (full/empty, open/closed, broken) handed to Continuity.",
+      "branch": "agent/030-props-designer",
+      "owns": [
+        "design/props.md",
+        "work/030-props-designer/",
+        "docs/handoffs/030-props-designer.md"
+      ],
+      "deliverable": "design/props.md"
+    },
+    {
+      "id": 31,
+      "slug": "costume-designer",
+      "title": "Costume Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design costumes per character and scene state; costume changes are continuity events, documented as such.",
+      "branch": "agent/031-costume-designer",
+      "owns": [
+        "design/costumes.md",
+        "work/031-costume-designer/",
+        "docs/handoffs/031-costume-designer.md"
+      ],
+      "deliverable": "design/costumes.md"
+    },
+    {
+      "id": 32,
+      "slug": "typography-designer",
+      "title": "Typography & Titles Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Own title card, credits, in-world signage type and subtitle styling. System fonts only, specified in master pixels with safe areas.",
+      "branch": "agent/032-typography-designer",
+      "owns": [
+        "design/typography.md",
+        "work/032-typography-designer/",
+        "docs/handoffs/032-typography-designer.md"
+      ],
+      "deliverable": "design/typography.md"
+    },
+    {
+      "id": 33,
+      "slug": "fx-designer",
+      "title": "FX Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Design the effects language: what effects exist, what they mean narratively, and their shape/color rules before anyone codes them.",
+      "branch": "agent/033-fx-designer",
+      "owns": [
+        "design/fx.md",
+        "work/033-fx-designer/",
+        "docs/handoffs/033-fx-designer.md"
+      ],
+      "deliverable": "design/fx.md"
+    },
+    {
+      "id": 34,
+      "slug": "lighting-designer",
+      "title": "Lighting Designer",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Own light logic per location and mood as flat shapes and palette shifts. No blur filters, no unapproved gradients.",
+      "branch": "agent/034-lighting-designer",
+      "owns": [
+        "design/lighting.md",
+        "work/034-lighting-designer/",
+        "docs/handoffs/034-lighting-designer.md"
+      ],
+      "deliverable": "design/lighting.md"
+    },
+    {
+      "id": 35,
+      "slug": "style-guide",
+      "title": "Style Guide Editor",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Compile the visual style guide every scene agent must follow: line weights, proportions, do/don't examples in coordinates and colors.",
+      "branch": "agent/035-style-guide",
+      "owns": [
+        "design/style-guide.md",
+        "work/035-style-guide/",
+        "docs/handoffs/035-style-guide.md"
+      ],
+      "deliverable": "design/style-guide.md"
+    },
+    {
+      "id": 36,
+      "slug": "design-qa",
+      "title": "Design QA Supervisor",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "2-design",
+      "mission": "Audit all designs against the style guide and script before scene work: silhouette tests, palette compliance, producibility in code.",
+      "branch": "agent/036-design-qa",
+      "owns": [
+        "docs/audits/design-qa.md",
+        "work/036-design-qa/",
+        "docs/handoffs/036-design-qa.md"
+      ],
+      "deliverable": "docs/audits/design-qa.md"
+    },
+    {
+      "id": 37,
+      "slug": "rig-lead",
+      "title": "Rig Lead",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "3-animation-systems",
+      "mission": "Own rig architecture: how characters are parameterized so scene agents keyframe poses instead of redrawing. Freeze the rig API.",
+      "branch": "agent/037-rig-lead",
+      "owns": [
+        "src/rigs/README.md",
+        "work/037-rig-lead/",
+        "docs/handoffs/037-rig-lead.md"
+      ],
+      "deliverable": "src/rigs/README.md"
+    },
+    {
+      "id": 38,
+      "slug": "rig-protagonist",
+      "title": "Protagonist Rig Engineer",
+      "supervisor": "Agent 37 Rig Lead",
+      "phase": "3-animation-systems",
+      "mission": "Build the protagonist's code rig: pose parameters, squash/stretch with volume preservation, expression parameters 0-1, pure function of frame + parameters.",
+      "branch": "agent/038-rig-protagonist",
+      "owns": [
+        "src/rigs/protagonist.js",
+        "work/038-rig-protagonist/",
+        "docs/handoffs/038-rig-protagonist.md"
+      ],
+      "deliverable": "src/rigs/protagonist.js"
+    },
+    {
+      "id": 39,
+      "slug": "rig-cast",
+      "title": "Cast Rig Engineer",
+      "supervisor": "Agent 37 Rig Lead",
+      "phase": "3-animation-systems",
+      "mission": "Build rigs and pose libraries for the supporting cast with held-pose economy: limited animation, not stiffness.",
+      "branch": "agent/039-rig-cast",
+      "owns": [
+        "src/rigs/cast.js",
+        "work/039-rig-cast/",
+        "docs/handoffs/039-rig-cast.md"
+      ],
+      "deliverable": "src/rigs/cast.js"
+    },
+    {
+      "id": 40,
+      "slug": "facial-acting",
+      "title": "Facial Acting & Eyes",
+      "supervisor": "Agent 02 Director",
+      "phase": "3-animation-systems",
+      "mission": "Own eyes, brows, blinks and micro-reactions: blink timing rules, eye-dart frames, deadpan holds, specified in frames.",
+      "branch": "agent/040-facial-acting",
+      "owns": [
+        "src/rigs/faces.js",
+        "work/040-facial-acting/",
+        "docs/handoffs/040-facial-acting.md"
+      ],
+      "deliverable": "src/rigs/faces.js"
+    },
+    {
+      "id": 41,
+      "slug": "lip-sync",
+      "title": "Lip Sync Engineer",
+      "supervisor": "Agent 37 Rig Lead",
+      "phase": "3-animation-systems",
+      "mission": "Build mouth charts for the locked dialogue language and the frame-accurate lip-sync pipeline from dialogue timings.",
+      "branch": "agent/041-lip-sync",
+      "owns": [
+        "src/rigs/mouths.js",
+        "work/041-lip-sync/",
+        "docs/handoffs/041-lip-sync.md"
+      ],
+      "deliverable": "src/rigs/mouths.js"
+    },
+    {
+      "id": 42,
+      "slug": "walk-cycles",
+      "title": "Walk Cycles & Body Mechanics",
+      "supervisor": "Agent 02 Director",
+      "phase": "3-animation-systems",
+      "mission": "Own locomotion and physical comedy cycles as reusable frame tables: weight, anticipation, follow-through, no contact sliding.",
+      "branch": "agent/042-walk-cycles",
+      "owns": [
+        "src/rigs/motion.js",
+        "work/042-walk-cycles/",
+        "docs/handoffs/042-walk-cycles.md"
+      ],
+      "deliverable": "src/rigs/motion.js"
+    },
+    {
+      "id": 43,
+      "slug": "acting-supervisor",
+      "title": "Acting Supervisor",
+      "supervisor": "Agent 02 Director",
+      "phase": "3-animation-systems",
+      "mission": "Review scene acting against the storyboard: intention readable in silhouette, holds deliberate, reactions timed to the frame.",
+      "branch": "agent/043-acting-supervisor",
+      "owns": [
+        "docs/audits/acting.md",
+        "work/043-acting-supervisor/",
+        "docs/handoffs/043-acting-supervisor.md"
+      ],
+      "deliverable": "docs/audits/acting.md"
+    },
+    {
+      "id": 44,
+      "slug": "camera",
+      "title": "Camera & Composition",
+      "supervisor": "Agent 02 Director",
+      "phase": "3-animation-systems",
+      "mission": "Own the virtual camera: keyframed pans/push-ins in master pixels, parallax factors per layer, subtitle-safe composition.",
+      "branch": "agent/044-camera",
+      "owns": [
+        "src/camera.js",
+        "work/044-camera/",
+        "docs/handoffs/044-camera.md"
+      ],
+      "deliverable": "src/camera.js"
+    },
+    {
+      "id": 45,
+      "slug": "transitions",
+      "title": "Transitions & Match Cuts",
+      "supervisor": "Agent 02 Director",
+      "phase": "3-animation-systems",
+      "mission": "Own every scene boundary: designed transitions or deliberate hard cuts, with shared shapes and exact first/last frames.",
+      "branch": "agent/045-transitions",
+      "owns": [
+        "src/transitions.js",
+        "work/045-transitions/",
+        "docs/handoffs/045-transitions.md"
+      ],
+      "deliverable": "src/transitions.js"
+    },
+    {
+      "id": 46,
+      "slug": "timing-charts",
+      "title": "Timing Charts & Easing",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "3-animation-systems",
+      "mission": "Own easing curves and timing-chart helpers (ones/twos/threes, holds, anticipation) as pure, tested functions.",
+      "branch": "agent/046-timing-charts",
+      "owns": [
+        "src/easing.js",
+        "work/046-timing-charts/",
+        "docs/handoffs/046-timing-charts.md"
+      ],
+      "deliverable": "src/easing.js"
+    },
+    {
+      "id": 47,
+      "slug": "cleanup",
+      "title": "Cleanup & Line Quality",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "3-animation-systems",
+      "mission": "Own line quality rules: locked line-weight scale, outline color discipline, and cleanup checks scene agents run on their work.",
+      "branch": "agent/047-cleanup",
+      "owns": [
+        "docs/cleanup.md",
+        "work/047-cleanup/",
+        "docs/handoffs/047-cleanup.md"
+      ],
+      "deliverable": "docs/cleanup.md"
+    },
+    {
+      "id": 48,
+      "slug": "inbetween",
+      "title": "Inbetween & Motion QA Tools",
+      "supervisor": "Agent 37 Rig Lead",
+      "phase": "3-animation-systems",
+      "mission": "Build tools that expose motion problems: onion-skin frame comparison, spacing charts, contact-slide detection.",
+      "branch": "agent/048-inbetween",
+      "owns": [
+        "tools/motion-qa.md",
+        "work/048-inbetween/",
+        "docs/handoffs/048-inbetween.md"
+      ],
+      "deliverable": "tools/motion-qa.md"
+    },
+    {
+      "id": 49,
+      "slug": "compositing",
+      "title": "Compositing & Layer Order",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "3-animation-systems",
+      "mission": "Own layer order and compositing rules: background, props, characters, lighting, FX, subtitles. Documented and enforced.",
+      "branch": "agent/049-compositing",
+      "owns": [
+        "docs/compositing.md",
+        "work/049-compositing/",
+        "docs/handoffs/049-compositing.md"
+      ],
+      "deliverable": "docs/compositing.md"
+    },
+    {
+      "id": 50,
+      "slug": "fx-engineer",
+      "title": "FX Engineer",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "3-animation-systems",
+      "mission": "Implement the designed effects as seeded, frame-pure code. Every random seed documented; effects never obscure dialogue faces.",
+      "branch": "agent/050-fx-engineer",
+      "owns": [
+        "src/fx.js",
+        "work/050-fx-engineer/",
+        "docs/handoffs/050-fx-engineer.md"
+      ],
+      "deliverable": "src/fx.js"
+    },
+    {
+      "id": 51,
+      "slug": "lighting-engineer",
+      "title": "Lighting Engineer",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "3-animation-systems",
+      "mission": "Implement lighting overlays and contact shadows per the lighting design, consistent direction within each scene.",
+      "branch": "agent/051-lighting-engineer",
+      "owns": [
+        "src/lighting.js",
+        "work/051-lighting-engineer/",
+        "docs/handoffs/051-lighting-engineer.md"
+      ],
+      "deliverable": "src/lighting.js"
+    },
+    {
+      "id": 52,
+      "slug": "pixel-tools",
+      "title": "Pixel Audit Tools Engineer",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "3-animation-systems",
+      "mission": "Build inspection tools supervisors use: frame grabber, coordinate grid, palette auditor, same-frame determinism diff, safe-area overlay.",
+      "branch": "agent/052-pixel-tools",
+      "owns": [
+        "tools/pixel-audit.md",
+        "work/052-pixel-tools/",
+        "docs/handoffs/052-pixel-tools.md"
+      ],
+      "deliverable": "tools/pixel-audit.md"
+    },
+    {
+      "id": 53,
+      "slug": "engine-architect",
+      "title": "Engine Architect",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "4-engineering",
+      "mission": "Own the core renderer contract: scene registry, layer compositor, any frame renders standalone. No external assets or libraries.",
+      "branch": "agent/053-engine-architect",
+      "owns": [
+        "src/engine.js",
+        "work/053-engine-architect/",
+        "docs/handoffs/053-engine-architect.md"
+      ],
+      "deliverable": "src/engine.js"
+    },
+    {
+      "id": 54,
+      "slug": "timeline-engineer",
+      "title": "Timeline & Deterministic Clock",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "4-engineering",
+      "mission": "Own time: frame/second conversion, scene boundaries summing to 7,200 frames, keyframe interpolation, hold/step timing.",
+      "branch": "agent/054-timeline-engineer",
+      "owns": [
+        "src/timeline.js",
+        "work/054-timeline-engineer/",
+        "docs/handoffs/054-timeline-engineer.md"
+      ],
+      "deliverable": "src/timeline.js"
+    },
+    {
+      "id": 55,
+      "slug": "renderer-engineer",
+      "title": "Renderer Engineer",
+      "supervisor": "Agent 53 Engine Architect",
+      "phase": "4-engineering",
+      "mission": "Own draw-call discipline and rendering correctness at 1920x1080: integer coordinates by default, justified sub-pixel only.",
+      "branch": "agent/055-renderer-engineer",
+      "owns": [
+        "src/renderer.js",
+        "work/055-renderer-engineer/",
+        "docs/handoffs/055-renderer-engineer.md"
+      ],
+      "deliverable": "src/renderer.js"
+    },
+    {
+      "id": 56,
+      "slug": "scene-registry",
+      "title": "Scene Registry Engineer",
+      "supervisor": "Agent 53 Engine Architect",
+      "phase": "4-engineering",
+      "mission": "Own how scenes register, load, and hand off first/last frame state to transitions and continuity.",
+      "branch": "agent/056-scene-registry",
+      "owns": [
+        "src/scenes/README.md",
+        "work/056-scene-registry/",
+        "docs/handoffs/056-scene-registry.md"
+      ],
+      "deliverable": "src/scenes/README.md"
+    },
+    {
+      "id": 57,
+      "slug": "audio-engine",
+      "title": "Audio Engine Engineer",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "4-engineering",
+      "mission": "Own the WebAudio playback/synthesis engine: dialogue, music and SFX as data, sample-accurate sync to frame numbers.",
+      "branch": "agent/057-audio-engine",
+      "owns": [
+        "src/audio/engine.js",
+        "work/057-audio-engine/",
+        "docs/handoffs/057-audio-engine.md"
+      ],
+      "deliverable": "src/audio/engine.js"
+    },
+    {
+      "id": 58,
+      "slug": "export-engineer",
+      "title": "Export & Delivery Engineer",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "4-engineering",
+      "mission": "Own frame-sequence export and video assembly: exactly 7,200 frames, 24 fps, 300.000 s, checksums, delivery checklist.",
+      "branch": "agent/058-export-engineer",
+      "owns": [
+        "tools/export.md",
+        "work/058-export-engineer/",
+        "docs/handoffs/058-export-engineer.md"
+      ],
+      "deliverable": "tools/export.md"
+    },
+    {
+      "id": 59,
+      "slug": "performance",
+      "title": "Performance Engineer",
+      "supervisor": "Agent 53 Engine Architect",
+      "phase": "4-engineering",
+      "mission": "Keep every frame under budget and scrubbing instant, with pixel-identical output before/after optimization (diff = 0).",
+      "branch": "agent/059-performance",
+      "owns": [
+        "docs/performance.md",
+        "work/059-performance/",
+        "docs/handoffs/059-performance.md"
+      ],
+      "deliverable": "docs/performance.md"
+    },
+    {
+      "id": 60,
+      "slug": "test-engineer",
+      "title": "Test Engineer",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "4-engineering",
+      "mission": "Own the validation suite every agent runs before reporting done: structure, ownership, determinism, palette, timing sums.",
+      "branch": "agent/060-test-engineer",
+      "owns": [
+        "tests/README.md",
+        "work/060-test-engineer/",
+        "docs/handoffs/060-test-engineer.md"
+      ],
+      "deliverable": "tests/README.md"
+    },
+    {
+      "id": 61,
+      "slug": "ci-engineer",
+      "title": "CI / Automation Engineer",
+      "supervisor": "Agent 58 Test Engineer",
+      "phase": "4-engineering",
+      "mission": "Own automated checks on every pull request: validation, ownership violations, forbidden APIs, render smoke tests.",
+      "branch": "agent/061-ci-engineer",
+      "owns": [
+        "docs/ci.md",
+        "work/061-ci-engineer/",
+        "docs/handoffs/061-ci-engineer.md"
+      ],
+      "deliverable": "docs/ci.md"
+    },
+    {
+      "id": 62,
+      "slug": "accessibility",
+      "title": "Accessibility Engineer",
+      "supervisor": "Agent 02 Director",
+      "phase": "4-engineering",
+      "mission": "Own subtitle readability, contrast, flash-rate safety, and the audio-description script. Accessibility is part of perfect.",
+      "branch": "agent/062-accessibility",
+      "owns": [
+        "docs/accessibility.md",
+        "work/062-accessibility/",
+        "docs/handoffs/062-accessibility.md"
+      ],
+      "deliverable": "docs/accessibility.md"
+    },
+    {
+      "id": 63,
+      "slug": "data-formats",
+      "title": "Data Formats Engineer",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "4-engineering",
+      "mission": "Own the data schemas (dialogue, subtitles, cues, keyframes) so 100 agents exchange files without inventing formats.",
+      "branch": "agent/063-data-formats",
+      "owns": [
+        "docs/data-formats.md",
+        "work/063-data-formats/",
+        "docs/handoffs/063-data-formats.md"
+      ],
+      "deliverable": "docs/data-formats.md"
+    },
+    {
+      "id": 64,
+      "slug": "release-engineer",
+      "title": "Build & Release Engineer",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "4-engineering",
+      "mission": "Own versioning, release notes, and the final deliverable package definition. Nothing ships unsigned.",
+      "branch": "agent/064-release-engineer",
+      "owns": [
+        "docs/release.md",
+        "work/064-release-engineer/",
+        "docs/handoffs/064-release-engineer.md"
+      ],
+      "deliverable": "docs/release.md"
+    },
+    {
+      "id": 65,
+      "slug": "scene-01-lead",
+      "title": "Scene 01 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 01 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/065-scene-01-lead",
+      "owns": [
+        "src/scenes/scene-01.js",
+        "work/065-scene-01-lead/",
+        "docs/handoffs/065-scene-01-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-01.js"
+    },
+    {
+      "id": 66,
+      "slug": "scene-01-animator",
+      "title": "Scene 01 Animator",
+      "supervisor": "Scene 01 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 01 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/066-scene-01-animator",
+      "owns": [
+        "src/scenes/scene-01-animation.js",
+        "work/066-scene-01-animator/",
+        "docs/handoffs/066-scene-01-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-01-animation.js"
+    },
+    {
+      "id": 67,
+      "slug": "scene-02-lead",
+      "title": "Scene 02 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 02 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/067-scene-02-lead",
+      "owns": [
+        "src/scenes/scene-02.js",
+        "work/067-scene-02-lead/",
+        "docs/handoffs/067-scene-02-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-02.js"
+    },
+    {
+      "id": 68,
+      "slug": "scene-02-animator",
+      "title": "Scene 02 Animator",
+      "supervisor": "Scene 02 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 02 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/068-scene-02-animator",
+      "owns": [
+        "src/scenes/scene-02-animation.js",
+        "work/068-scene-02-animator/",
+        "docs/handoffs/068-scene-02-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-02-animation.js"
+    },
+    {
+      "id": 69,
+      "slug": "scene-03-lead",
+      "title": "Scene 03 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 03 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/069-scene-03-lead",
+      "owns": [
+        "src/scenes/scene-03.js",
+        "work/069-scene-03-lead/",
+        "docs/handoffs/069-scene-03-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-03.js"
+    },
+    {
+      "id": 70,
+      "slug": "scene-03-animator",
+      "title": "Scene 03 Animator",
+      "supervisor": "Scene 03 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 03 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/070-scene-03-animator",
+      "owns": [
+        "src/scenes/scene-03-animation.js",
+        "work/070-scene-03-animator/",
+        "docs/handoffs/070-scene-03-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-03-animation.js"
+    },
+    {
+      "id": 71,
+      "slug": "scene-04-lead",
+      "title": "Scene 04 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 04 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/071-scene-04-lead",
+      "owns": [
+        "src/scenes/scene-04.js",
+        "work/071-scene-04-lead/",
+        "docs/handoffs/071-scene-04-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-04.js"
+    },
+    {
+      "id": 72,
+      "slug": "scene-04-animator",
+      "title": "Scene 04 Animator",
+      "supervisor": "Scene 04 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 04 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/072-scene-04-animator",
+      "owns": [
+        "src/scenes/scene-04-animation.js",
+        "work/072-scene-04-animator/",
+        "docs/handoffs/072-scene-04-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-04-animation.js"
+    },
+    {
+      "id": 73,
+      "slug": "scene-05-lead",
+      "title": "Scene 05 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 05 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/073-scene-05-lead",
+      "owns": [
+        "src/scenes/scene-05.js",
+        "work/073-scene-05-lead/",
+        "docs/handoffs/073-scene-05-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-05.js"
+    },
+    {
+      "id": 74,
+      "slug": "scene-05-animator",
+      "title": "Scene 05 Animator",
+      "supervisor": "Scene 05 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 05 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/074-scene-05-animator",
+      "owns": [
+        "src/scenes/scene-05-animation.js",
+        "work/074-scene-05-animator/",
+        "docs/handoffs/074-scene-05-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-05-animation.js"
+    },
+    {
+      "id": 75,
+      "slug": "scene-06-lead",
+      "title": "Scene 06 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 06 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/075-scene-06-lead",
+      "owns": [
+        "src/scenes/scene-06.js",
+        "work/075-scene-06-lead/",
+        "docs/handoffs/075-scene-06-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-06.js"
+    },
+    {
+      "id": 76,
+      "slug": "scene-06-animator",
+      "title": "Scene 06 Animator",
+      "supervisor": "Scene 06 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 06 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/076-scene-06-animator",
+      "owns": [
+        "src/scenes/scene-06-animation.js",
+        "work/076-scene-06-animator/",
+        "docs/handoffs/076-scene-06-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-06-animation.js"
+    },
+    {
+      "id": 77,
+      "slug": "scene-07-lead",
+      "title": "Scene 07 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 07 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/077-scene-07-lead",
+      "owns": [
+        "src/scenes/scene-07.js",
+        "work/077-scene-07-lead/",
+        "docs/handoffs/077-scene-07-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-07.js"
+    },
+    {
+      "id": 78,
+      "slug": "scene-07-animator",
+      "title": "Scene 07 Animator",
+      "supervisor": "Scene 07 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 07 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/078-scene-07-animator",
+      "owns": [
+        "src/scenes/scene-07-animation.js",
+        "work/078-scene-07-animator/",
+        "docs/handoffs/078-scene-07-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-07-animation.js"
+    },
+    {
+      "id": 79,
+      "slug": "scene-08-lead",
+      "title": "Scene 08 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 08 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/079-scene-08-lead",
+      "owns": [
+        "src/scenes/scene-08.js",
+        "work/079-scene-08-lead/",
+        "docs/handoffs/079-scene-08-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-08.js"
+    },
+    {
+      "id": 80,
+      "slug": "scene-08-animator",
+      "title": "Scene 08 Animator",
+      "supervisor": "Scene 08 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 08 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/080-scene-08-animator",
+      "owns": [
+        "src/scenes/scene-08-animation.js",
+        "work/080-scene-08-animator/",
+        "docs/handoffs/080-scene-08-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-08-animation.js"
+    },
+    {
+      "id": 81,
+      "slug": "scene-09-lead",
+      "title": "Scene 09 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 09 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/081-scene-09-lead",
+      "owns": [
+        "src/scenes/scene-09.js",
+        "work/081-scene-09-lead/",
+        "docs/handoffs/081-scene-09-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-09.js"
+    },
+    {
+      "id": 82,
+      "slug": "scene-09-animator",
+      "title": "Scene 09 Animator",
+      "supervisor": "Scene 09 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 09 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/082-scene-09-animator",
+      "owns": [
+        "src/scenes/scene-09-animation.js",
+        "work/082-scene-09-animator/",
+        "docs/handoffs/082-scene-09-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-09-animation.js"
+    },
+    {
+      "id": 83,
+      "slug": "scene-10-lead",
+      "title": "Scene 10 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 10 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/083-scene-10-lead",
+      "owns": [
+        "src/scenes/scene-10.js",
+        "work/083-scene-10-lead/",
+        "docs/handoffs/083-scene-10-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-10.js"
+    },
+    {
+      "id": 84,
+      "slug": "scene-10-animator",
+      "title": "Scene 10 Animator",
+      "supervisor": "Scene 10 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 10 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/084-scene-10-animator",
+      "owns": [
+        "src/scenes/scene-10-animation.js",
+        "work/084-scene-10-animator/",
+        "docs/handoffs/084-scene-10-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-10-animation.js"
+    },
+    {
+      "id": 85,
+      "slug": "scene-11-lead",
+      "title": "Scene 11 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 11 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/085-scene-11-lead",
+      "owns": [
+        "src/scenes/scene-11.js",
+        "work/085-scene-11-lead/",
+        "docs/handoffs/085-scene-11-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-11.js"
+    },
+    {
+      "id": 86,
+      "slug": "scene-11-animator",
+      "title": "Scene 11 Animator",
+      "supervisor": "Scene 11 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 11 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/086-scene-11-animator",
+      "owns": [
+        "src/scenes/scene-11-animation.js",
+        "work/086-scene-11-animator/",
+        "docs/handoffs/086-scene-11-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-11-animation.js"
+    },
+    {
+      "id": 87,
+      "slug": "scene-12-lead",
+      "title": "Scene 12 Lead",
+      "supervisor": "Agent 02 Director + Agent 03 Art Director",
+      "phase": "5-scenes",
+      "mission": "Own scene 12 end to end once the script breakdown locks its content and frame range: staging from the storyboard, gag and emotional landing frames, clean handoff to the next scene. You are the only agent who edits this scene's main file; request rig/background changes from their owners.",
+      "branch": "agent/087-scene-12-lead",
+      "owns": [
+        "src/scenes/scene-12.js",
+        "work/087-scene-12-lead/",
+        "docs/handoffs/087-scene-12-lead.md"
+      ],
+      "deliverable": "src/scenes/scene-12.js"
+    },
+    {
+      "id": 88,
+      "slug": "scene-12-animator",
+      "title": "Scene 12 Animator",
+      "supervisor": "Scene 12 Lead",
+      "phase": "5-scenes",
+      "mission": "Animate scene 12 under its Lead: keyframes, holds, acting beats, lip-sync alignment within +/-2 frames, background life. Work in your own file so you and the Lead never collide.",
+      "branch": "agent/088-scene-12-animator",
+      "owns": [
+        "src/scenes/scene-12-animation.js",
+        "work/088-scene-12-animator/",
+        "docs/handoffs/088-scene-12-animator.md"
+      ],
+      "deliverable": "src/scenes/scene-12-animation.js"
+    },
+    {
+      "id": 89,
+      "slug": "composer",
+      "title": "Composer",
+      "supervisor": "Agent 02 Director",
+      "phase": "6-audio",
+      "mission": "Compose the score as cue sheet + renderable note data: a motif that develops across the film and resolves only when the story does. Cues locked to frames.",
+      "branch": "agent/089-composer",
+      "owns": [
+        "src/audio/music-data.js",
+        "work/089-composer/",
+        "docs/handoffs/089-composer.md"
+      ],
+      "deliverable": "src/audio/music-data.js"
+    },
+    {
+      "id": 90,
+      "slug": "sound-designer",
+      "title": "Sound Designer",
+      "supervisor": "Agent 02 Director",
+      "phase": "6-audio",
+      "mission": "Design the sound world with frame-placed cues and synthesis recipes. Silence is designed, not empty.",
+      "branch": "agent/090-sound-designer",
+      "owns": [
+        "src/audio/sfx-data.js",
+        "work/090-sound-designer/",
+        "docs/handoffs/090-sound-designer.md"
+      ],
+      "deliverable": "src/audio/sfx-data.js"
+    },
+    {
+      "id": 91,
+      "slug": "foley-synth",
+      "title": "Foley / Synthesis Engineer",
+      "supervisor": "Agent 90 Sound Designer",
+      "phase": "6-audio",
+      "mission": "Implement every sound effect as synthesis (no sample files) matching the sound design recipes.",
+      "branch": "agent/091-foley-synth",
+      "owns": [
+        "src/audio/foley.js",
+        "work/091-foley-synth/",
+        "docs/handoffs/091-foley-synth.md"
+      ],
+      "deliverable": "src/audio/foley.js"
+    },
+    {
+      "id": 92,
+      "slug": "dialogue-editor",
+      "title": "Dialogue Editor",
+      "supervisor": "Agent 12 Voice Director",
+      "phase": "6-audio",
+      "mission": "Own dialogue timing data: every line's start/end frames, breaths, overlaps, and sync verification against picture.",
+      "branch": "agent/092-dialogue-editor",
+      "owns": [
+        "src/audio/dialogue-data.js",
+        "work/092-dialogue-editor/",
+        "docs/handoffs/092-dialogue-editor.md"
+      ],
+      "deliverable": "src/audio/dialogue-data.js"
+    },
+    {
+      "id": 93,
+      "slug": "mix-engineer",
+      "title": "Mix Engineer",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "6-audio",
+      "mission": "Own the mix spec: dialogue intelligibility first, loudness target, true-peak ceiling, silence floors, zero sync drift over 300 s.",
+      "branch": "agent/093-mix-engineer",
+      "owns": [
+        "docs/mix.md",
+        "work/093-mix-engineer/",
+        "docs/handoffs/093-mix-engineer.md"
+      ],
+      "deliverable": "docs/mix.md"
+    },
+    {
+      "id": 94,
+      "slug": "audio-qa",
+      "title": "Audio QA Supervisor",
+      "supervisor": "Agent 02 Director",
+      "phase": "6-audio",
+      "mission": "Audit music, effects, dialogue and mix against picture with frame references. Sign or reject with evidence.",
+      "branch": "agent/094-audio-qa",
+      "owns": [
+        "docs/audits/audio-qa.md",
+        "work/094-audio-qa/",
+        "docs/handoffs/094-audio-qa.md"
+      ],
+      "deliverable": "docs/audits/audio-qa.md"
+    },
+    {
+      "id": 95,
+      "slug": "pixel-audit-supervisor",
+      "title": "Pixel Audit Supervisor",
+      "supervisor": "Agent 03 Art Director",
+      "phase": "7-qa",
+      "mission": "Independently audit merged work pixel by pixel: palette, line weights, coordinates, safe areas, determinism. Sign or reject with frame numbers and coordinates, never vibes.",
+      "branch": "agent/095-pixel-audit-supervisor",
+      "owns": [
+        "docs/audits/pixel-audit.md",
+        "work/095-pixel-audit-supervisor/",
+        "docs/handoffs/095-pixel-audit-supervisor.md"
+      ],
+      "deliverable": "docs/audits/pixel-audit.md"
+    },
+    {
+      "id": 96,
+      "slug": "animation-qa",
+      "title": "Animation QA Supervisor",
+      "supervisor": "Agent 02 Director",
+      "phase": "7-qa",
+      "mission": "Audit motion at full speed, half speed and frame by frame: timing, holds, anticipation, contact sliding, blink and lip-sync placement.",
+      "branch": "agent/096-animation-qa",
+      "owns": [
+        "docs/audits/animation-qa.md",
+        "work/096-animation-qa/",
+        "docs/handoffs/096-animation-qa.md"
+      ],
+      "deliverable": "docs/audits/animation-qa.md"
+    },
+    {
+      "id": 97,
+      "slug": "comedy-qa",
+      "title": "Comedy Timing QA",
+      "supervisor": "Agent 09 Script Creator",
+      "phase": "7-qa",
+      "mission": "Audit joke mechanics: setup clarity, payoff frame, reaction hold, dead air. A joke that needs explaining in the report has failed; say so.",
+      "branch": "agent/097-comedy-qa",
+      "owns": [
+        "docs/audits/comedy-qa.md",
+        "work/097-comedy-qa/",
+        "docs/handoffs/097-comedy-qa.md"
+      ],
+      "deliverable": "docs/audits/comedy-qa.md"
+    },
+    {
+      "id": 98,
+      "slug": "continuity-qa",
+      "title": "Continuity QA",
+      "supervisor": "Agent 06 Continuity Supervisor",
+      "phase": "7-qa",
+      "mission": "Verify the continuity bible against actual rendered frames: prop states, clocks, costumes, background states across cuts.",
+      "branch": "agent/098-continuity-qa",
+      "owns": [
+        "docs/audits/continuity-qa.md",
+        "work/098-continuity-qa/",
+        "docs/handoffs/098-continuity-qa.md"
+      ],
+      "deliverable": "docs/audits/continuity-qa.md"
+    },
+    {
+      "id": 99,
+      "slug": "code-review",
+      "title": "Code Review Supervisor",
+      "supervisor": "Agent 04 Technical Director",
+      "phase": "7-qa",
+      "mission": "Review every patch for ownership violations, API breakage, non-determinism, hidden assets and readability. Reject politely, specifically, with line references.",
+      "branch": "agent/099-code-review",
+      "owns": [
+        "docs/audits/code-review.md",
+        "work/099-code-review/",
+        "docs/handoffs/099-code-review.md"
+      ],
+      "deliverable": "docs/audits/code-review.md"
+    },
+    {
+      "id": 100,
+      "slug": "final-qc",
+      "title": "Final QC & Delivery Supervisor",
+      "supervisor": "Agent 01 Showrunner",
+      "phase": "7-qa",
+      "mission": "Own picture lock: full 7,200-frame verification, runtime, resolution, loudness, subtitles, credits, checksum, and the final screening report. Nothing ships unsigned.",
+      "branch": "agent/100-final-qc",
+      "owns": [
+        "docs/audits/final-qc.md",
+        "work/100-final-qc/",
+        "docs/handoffs/100-final-qc.md"
+      ],
+      "deliverable": "docs/audits/final-qc.md"
+    }
+  ]
+}
